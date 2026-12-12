@@ -26,6 +26,10 @@
 
 ---
 
+> [!IMPORTANT]
+> **项目暂停迭代（已归档）** — **osu!next** 现已暂停更新迭代，线上站点保持现状继续运行。
+> 欢迎关注作者的 [X (@YGNC232031)](https://x.com/YGNC232031) 和 [Bilibili](https://space.bilibili.com/162599415)，后续将推出独立音游项目。
+
 > **非官方项目声明**
 > **osu!next** 是独立的非官方开源项目，与 ppy Pty Ltd 无关，也未获得其认可。「osu!」是 ppy Pty Ltd 的商标。本项目不使用官方 `osu-resources` 中的任何皮肤贴图、音效或字体素材。
 

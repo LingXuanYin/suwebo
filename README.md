@@ -26,6 +26,10 @@
 
 ---
 
+> [!IMPORTANT]
+> **Development Paused (Archived)** — Active development on **osu!next** is paused; the live site stays online as-is.
+> Follow me on [X (@YGNC232031)](https://x.com/YGNC232031) and [Bilibili](https://space.bilibili.com/162599415) for updates — an independent rhythm game project is coming next.
+
 > **Unofficial Project Disclaimer**
 > **osu!next** is an independent, unofficial project. It is **not** affiliated with or endorsed by ppy Pty Ltd. "osu!" is a trademark of ppy Pty Ltd. No official `osu-resources` assets (skins, sounds, or proprietary fonts) are used in this repository.
 
